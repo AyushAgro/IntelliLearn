@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Flask / local data (never commit user uploads or SQLite with real data)
+backend/instance/
+backend/uploads/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Hugging Face / model cache (large; optional: remove this line if you want cache tracked)
+.cache/
+*.pt
+*.bin
